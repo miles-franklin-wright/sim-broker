@@ -6,3 +6,9 @@ __pycache__/
 guide.md
 
 lake/silver/heartbeat/year=2025/
+# Local environment files hold credentials and must never be committed.
+# Copy infra/.env.example to infra/.env and fill in the values locally.
+**/.env
+**/.env.*
+!**/.env.example
+infra/.env
