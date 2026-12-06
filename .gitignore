@@ -1,1 +1,13 @@
 .venv/
+
+# Python build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local environment files hold credentials and must never be committed.
+# Copy .env.example to .env (or infra/.env) and fill in the values locally.
+**/.env
+**/.env.*
+!**/.env.example
+infra/.env
